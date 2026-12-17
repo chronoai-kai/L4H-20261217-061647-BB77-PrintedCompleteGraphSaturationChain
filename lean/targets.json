@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2e09fd30bc127c62b3aaf0fe65697b6af70330d26f77f3f37e4abfcc4f05a73d",
-      "source": {
-        "revision": "87fe61821814fa860f1452c2dec6d6022a978a8c",
-        "path": "README.md",
-        "sha256": "fb57eb2e78859106f8a0794b4952bf5621dbec99372b170b3df62823d531347a",
-        "authors": [
-          "Open Problem Garden editors (printed display)"
-        ],
-        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs as printed",
-        "prior_credit": "The Garden prints a second equals sign. Its display is false. Erdős, Hajnal and Moon proved the subtraction formula."
-      },
       "reading": {
         "en": {
           "statement": "Test the printed assertion for all $n\\ge k\\ge2$ that $\\operatorname{sat}(K_n,K_k)=\\binom n2=\\binom{n-k+2}2$.",
@@ -35,7 +23,43 @@
           "title": "完全图饱和数的原页连等式",
           "value": "用二阶完全图即可否定原连等式。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For clique order two only the empty graph is saturated. At equal orders a complete graph missing one edge is saturated.",
+        "correspondence": {
+          "conclusion": "Test the printed assertion for all $n\\ge k\\ge2$ that $\\operatorname{sat}(K_n,K_k)=\\binom n2=\\binom{n-k+2}2$.",
+          "correspondence": "At host and clique order two, the empty graph is saturated and the first binomial is one. Unordered edges are two-element sets. The minimum includes a witness and a universal lower bound.",
+          "definitions": "Unordered edges are two-element sets. The minimum includes a witness and a universal lower bound.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. Use the complete graph on $n$ vertices. Each $k$-subset contributes its set of all pairs to $\\mathcal C$.",
+          "reviewer": "site-review-phwOJl0spWYo_4myd6RHz8_7gGNvTlEIGM6mh77uJhY",
+          "scope": "The target is the conjunction of the first equality with the second equality. The printed mistake belongs to the Garden entry alone.",
+          "source_statement": "Test the printed assertion for all $n\\ge k\\ge2$ that $\\operatorname{sat}(K_n,K_k)=\\binom n2=\\binom{n-k+2}2$."
+        },
+        "dependencies": "Finite sets, cardinality and elementary arithmetic.",
+        "domains": "Finite complete graphs with at least two vertices and clique order between two and the host order.",
+        "evidence": {
+          "audit_sha256": "4c2fe9fd5015a7e4e99ef692eab1559fdface9a186a6b2b2ee329979bbee10f2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1575bcad71ceec548a4a95eb13d68fed1908fdb94c9da9b2f2e670633440675a"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-87fe61821814fa860f1452c2dec6d6022a978a8c",
+        "reviewer": "site-review-phwOJl0spWYo_4myd6RHz8_7gGNvTlEIGM6mh77uJhY",
+        "source_sha256": "fb57eb2e78859106f8a0794b4952bf5621dbec99372b170b3df62823d531347a",
+        "target_digest": "2e09fd30bc127c62b3aaf0fe65697b6af70330d26f77f3f37e4abfcc4f05a73d"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden editors (printed display)"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs as printed",
+        "path": "README.md",
+        "prior_credit": "The Garden prints a second equals sign. Its display is false. Erdős, Hajnal and Moon proved the subtraction formula.",
+        "revision": "87fe61821814fa860f1452c2dec6d6022a978a8c",
+        "sha256": "fb57eb2e78859106f8a0794b4952bf5621dbec99372b170b3df62823d531347a"
+      },
+      "state": "ready",
+      "target_digest": "2e09fd30bc127c62b3aaf0fe65697b6af70330d26f77f3f37e4abfcc4f05a73d"
     }
   }
 }
