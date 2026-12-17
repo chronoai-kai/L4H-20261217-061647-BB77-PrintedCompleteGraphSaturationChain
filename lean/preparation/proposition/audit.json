@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "二阶宿主配二阶禁团时唯一允许边集是空集。",
+      "clause": "order",
+      "conclusion": "两个阶数取遍定理的闭区间，包括相等的端点。",
+      "definitions": "宿主顶点取有限序数，每个二元子集编码一条边。",
+      "dependencies": "自然数大小约束保证先相减再加二不发生截断。",
+      "hypotheses": "禁团阶数不超过宿主，保证能选择相应的顶点子集。",
+      "nonvacuity": "取三阶宿主与二阶禁团已得到另一允许输入。",
+      "quantifiers": "同时遍历完全图阶数及从二到该阶数的禁团大小。",
+      "scope_and_credit": "页面讨论与综述定理一对阶数的范围完全一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两阶均为二时空集已饱和，零不等于一。",
+      "clause": "first",
+      "conclusion": "第一项要求最少边数等于整个宿主的边数。",
+      "definitions": "先枚举全部顶点对，再用禁团边集检验每个候选。",
+      "dependencies": "最小值定义含达到性，不能靠无候选图使等式成立。",
+      "hypotheses": "原始边集无禁团，单独加任一缺边会生成禁团。",
+      "nonvacuity": "空图加入唯一边成为二阶团，故反例确实满足前提。",
+      "quantifiers": "对每对允许阶数均要求最少边数取第一项。",
+      "scope_and_credit": "保留题页误印作为待检验断言，未归作正确结论。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两阶均为三时左边为三而右边为一。",
+      "clause": "second",
+      "conclusion": "合取第二项直接断言组合数相等，未替换为相减。",
+      "definitions": "两个组合数分别数全体无序对和缩小后点集的无序对。",
+      "dependencies": "组合数由有限集合选取二元子集的基数计算。",
+      "hypotheses": "因宿主阶数不小于团阶，两项上指标至少为二。",
+      "nonvacuity": "两阶均为二时此项成立，首项仍然失败。",
+      "quantifiers": "第二个等号与第一个等号共享同样的两个全称变量。",
+      "scope_and_credit": "第二个等号在冻结网页可见，综述提供校正对照。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1575bcad71ceec548a4a95eb13d68fed1908fdb94c9da9b2f2e670633440675a",
+  "repository": "lean4human/L4H-20261217-061647-BB77-PrintedCompleteGraphSaturationChain",
+  "reviewer_operation": "site-review-phwOJl0spWYo_4myd6RHz8_7gGNvTlEIGM6mh77uJhY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "逐字核对网页讨论中两个等号，首段是关于最少边数的等式，第二段是两项组合数之间的等式。保持其合取及全部允许阶数并明确该式可反驳，纠正的数学内容另列。",
+  "source_digest": "fb57eb2e78859106f8a0794b4952bf5621dbec99372b170b3df62823d531347a",
+  "target_id": "proposition"
+}
