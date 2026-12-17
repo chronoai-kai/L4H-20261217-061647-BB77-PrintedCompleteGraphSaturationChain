@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB77-PrintedCompleteGraphSaturationChain",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2e09fd30bc127c62b3aaf0fe65697b6af70330d26f77f3f37e4abfcc4f05a73d",
+      "source": {
+        "revision": "87fe61821814fa860f1452c2dec6d6022a978a8c",
+        "path": "README.md",
+        "sha256": "fb57eb2e78859106f8a0794b4952bf5621dbec99372b170b3df62823d531347a",
+        "authors": [
+          "Open Problem Garden editors (printed display)"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs as printed",
+        "prior_credit": "The Garden prints a second equals sign. Its display is false. Erdős, Hajnal and Moon proved the subtraction formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "Test the printed assertion for all $n\\ge k\\ge2$ that $\\operatorname{sat}(K_n,K_k)=\\binom n2=\\binom{n-k+2}2$.",
+          "title": "The printed equalities for clique saturation",
+          "value": "Disprove the literal display already at clique order two."
+        },
+        "zh": {
+          "statement": "检验原页断言，即对一切 $n\\ge k\\ge2$ 均有 $\\operatorname{sat}(K_n,K_k)=\\binom n2=\\binom{n-k+2}2$。",
+          "title": "完全图饱和数的原页连等式",
+          "value": "用二阶完全图即可否定原连等式。"
+        }
+      }
+    }
+  }
 }
